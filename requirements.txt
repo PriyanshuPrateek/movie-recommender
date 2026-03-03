@@ -1,0 +1,6 @@
+streamlit
+pandas
+requests
+gdown
+pickle
+python-dotenv
